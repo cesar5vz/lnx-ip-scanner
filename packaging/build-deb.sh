@@ -10,6 +10,7 @@ rm -rf "$root"
 install -Dm755 target/release/lnx-ip-scanner "$root/usr/bin/lnx-ip-scanner"
 install -Dm644 packaging/io.github.lnx_ip_scanner.desktop -t "$root/usr/share/applications"
 install -Dm644 packaging/lnx-ip-scanner.svg -t "$root/usr/share/icons/hicolor/scalable/apps"
+install -Dm644 LICENSE "$root/usr/share/doc/lnx-ip-scanner/copyright"
 mkdir -p "$root/DEBIAN"
 cat > "$root/DEBIAN/control" <<EOF
 Package: lnx-ip-scanner

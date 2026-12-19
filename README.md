@@ -92,3 +92,11 @@ NetBIOS. No usa nmap ni necesita root, siempre que el sistema permita hacer ping
 - `src/`: motor de escaneo
 - `src/ui/`: ventana
 - `data/oui.tsv`: fabricantes, del registro público de la IEEE (paquete `ieee-data` de Debian)
+
+## Licencia
+
+[MIT](LICENSE): podés usarlo, modificarlo y compartirlo libremente, conservando el aviso de licencia.
+
+**Se entrega tal como está, sin garantías de ningún tipo.** El autor no se responsabiliza por daños,
+pérdidas ni por el uso que se le dé. Quien lo usa lo hace bajo su propia responsabilidad. El texto
+legal que vale es el del archivo [LICENSE](LICENSE).

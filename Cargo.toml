@@ -3,6 +3,7 @@ name = "lnx-ip-scanner"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.92"
+license = "MIT"
 
 [dependencies]
 gtk = { version = "0.11.5", package = "gtk4", features = ["v4_12"] }
