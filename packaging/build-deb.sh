@@ -2,6 +2,8 @@
 # Compila y genera target/lnx-ip-scanner_<versión>_<arquitectura>.deb
 set -eu
 cd "$(dirname "$0")/.."
+# Sin esto, el ejecutable incluye la ruta de la carpeta personal de quien compila.
+export RUSTFLAGS="--remap-path-prefix=$HOME=/build"
 cargo build --release --locked
 version=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)
 arch=$(dpkg --print-architecture)
