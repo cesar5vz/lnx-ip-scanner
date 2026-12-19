@@ -1,0 +1,12 @@
+.toolbar { padding: 4px 6px; border-bottom: 1px solid alpha(currentColor, 0.15); }
+.rangebar { padding: 6px; }
+.scan-button { padding: 6px 14px; font-weight: bold; }
+.scan-button image { color: #3584e4; }
+.statusbar { padding: 4px 8px; border-top: 1px solid alpha(currentColor, 0.15); }
+.statusbar progressbar trough, .statusbar progressbar progress { min-height: 14px; border-radius: 2px; }
+.statusbar progressbar progress { background: #26a269; }
+columnview listview row cell { padding: 3px 8px; }
+.alive { color: #3584e4; }
+row:selected .alive { color: inherit; }
+.dead { color: alpha(currentColor, 0.35); }
+.error-text { color: #e01b24; }

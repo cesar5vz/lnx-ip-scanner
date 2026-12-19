@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=LNX IP Scanner
+Comment=Busca los equipos conectados a tu red
+Exec=lnx-ip-scanner
+Icon=lnx-ip-scanner
+Terminal=false
+Categories=Network;GTK;
+Keywords=ip;red;ping;escáner;scanner;lan;
