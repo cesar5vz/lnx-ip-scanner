@@ -64,13 +64,25 @@ También podés escribir otro rango: `192.168.1.1-254`, `10.0.0.0/24` o varios s
 
 ## Instalación
 
-Necesita un Linux con GTK 4.12 o posterior. Se desarrolló y probó en Debian 13.
+### [⬇ Descargar la última versión](https://github.com/cesar5vz/lnx-ip-scanner/releases/latest)
 
-Si ya tenés el paquete `.deb`, instalalo como administrador:
+Bajá el archivo que termina en `.deb`. Es para computadoras comunes de 64 bits (Intel o AMD) con
+Debian 13; en otras distribuciones basadas en Debian con GTK 4.12 o posterior debería funcionar,
+pero no se probó.
+
+Para instalarlo, abrí una terminal en la carpeta de descargas y ejecutá:
 
 ```bash
-apt install ./lnx-ip-scanner_0.1.0_amd64.deb
+sudo apt install ./lnx-ip-scanner_0.1.0_amd64.deb
 ```
+
+Si dice que tu usuario no está en *sudoers*, usá este otro, que pide la contraseña de root:
+
+```bash
+su - -c "apt install $PWD/lnx-ip-scanner_0.1.0_amd64.deb"
+```
+
+Después buscá **LNX IP Scanner** en el menú de aplicaciones.
 
 ### Compilar desde el código
 
